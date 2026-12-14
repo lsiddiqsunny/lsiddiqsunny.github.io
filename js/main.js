@@ -172,6 +172,7 @@ document.addEventListener('DOMContentLoaded', function () {
 // Abstract expand/collapse — injects toggle + text for each known paper
 document.addEventListener('DOMContentLoaded', function () {
   var abstracts = {
+    'bibtex-25': 'We present STRATA, a static-analysis-guided LLM pipeline that injects security mitigation tactics into Java programs, combining WALA-based localization of taint-sensitive paths, structured diff patches, and iterative build and syntax-aware policy verification; on 632 tasks from four Java benchmarks it produces validated patches for 47.1% of tasks with GPT-4o-mini and 45.2% with Qwen3-Coder, outperforming LLM and template-based baselines on security-oriented benchmarks.',
     'bibtex-21': 'We systematically study remote code execution risks in ML model hosting ecosystems such as Hugging Face, analyzing how malicious model artifacts exploit serialization vulnerabilities across popular ML frameworks and quantifying the attack surface across thousands of publicly shared models.',
     'bibtex-20': 'We conduct the first large-scale empirical study of AI-generated pull requests on GitHub, examining the security properties of code contributed by autonomous AI agents and identifying patterns of security weaknesses introduced by AI teammates.',
     'bibtex-19': 'We evaluate the software security comprehension of state-of-the-art large language models, measuring their ability to detect, explain, and reason about vulnerabilities across multiple CWE categories and programming languages.',
@@ -239,6 +240,7 @@ document.addEventListener('DOMContentLoaded', function () {
     'bibtex-15': 'DOI:10.1109/NLBSE66842.2025.00013',
     'bibtex-16': 'DOI:10.1007/s10844-025-00968-y',
     'bibtex-23': 'arXiv:2606.31159'
+    // TODO 'bibtex-25' (STRATA, JSS): add its DOI once published; not yet indexed by Semantic Scholar
   };
 
   var listItems = document.querySelectorAll('.pub-section ol li');
